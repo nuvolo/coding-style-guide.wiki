@@ -18,10 +18,13 @@ When writing business logic into code, always attempt to separate the business l
 ```
         // Capture closure states into its own array
         var closureStates = [3,4,7];
+
         // Verify the current state is one of the closure states
         var requiresClosureFields = newState.indexOf(closureStates) > -1;
+
         // Capture fields to mandate on closure into its own array
         var closureFields = ["resolution_code", "resolution_detail", "service_date"];
+
         // Now we can write generic code to set mandatory state on resolution fields based on resolution state
         for (var cf=0; cf<closureFields.length; cf++) {
             var thisClosureField = closureFields[cf];
